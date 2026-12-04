@@ -35,5 +35,6 @@ Agents write much of our code. People hold the keys: nothing an agent produces i
 
 - [Mateo Robles](https://github.com/sykosyber) — product, HCI, machine learning and systems
 - [Seth Carlson](https://github.com/sdcarlson) — engineering infrastructure and architecture on RISE; systems work on OSAHR
+- [Amin Abdi](https://github.com/Aminezel) — creative director and product design
 
 [**syberlabs.io**](https://syberlabs.io/) · [**Email**](mailto:syberlabs.software@gmail.com)
